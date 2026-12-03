@@ -12,4 +12,4 @@ python, sqlite, html, css, javascript, full-stack-development, software-architec
 
 ## Evidence
 
-Original v11.1 ZIP recovered; source will be uploaded separately from the prepared release package. See smoke-test.md. No live customer records included.
+The original v11.1 release files are included in the upload package. See [smoke-test.md](smoke-test.md). No live customer records included.

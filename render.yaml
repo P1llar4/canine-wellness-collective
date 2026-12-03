@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: canine-wellness-collective
+    runtime: docker
+    healthCheckPath: /healthz
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: WELLNESS_PASSWORD
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: WELLNESS_DB_PATH
+        value: /var/data/wellness.db
+      - key: WELLNESS_MEDIA_DIR
+        value: /var/data/media
+      - key: PAYMENTS_MODE
+        value: disabled
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: STRIPE_PLUS_PRICE_ID
+        sync: false
+      - key: STRIPE_PREMIUM_PRICE_ID
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: 587
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+    disk:
+      name: canine-wellness-data
+      mountPath: /var/data
+      sizeGB: 1
