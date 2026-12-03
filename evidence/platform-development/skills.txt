@@ -1,0 +1,8 @@
+python
+sqlite
+html
+css
+javascript
+full-stack-development
+software-architecture
+e-commerce

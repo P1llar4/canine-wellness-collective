@@ -1,0 +1,8 @@
+project-management
+program-management
+project-governance
+pmo
+strategic-planning
+risk-management
+resource-management
+stakeholder-management

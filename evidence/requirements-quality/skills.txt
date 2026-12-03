@@ -1,0 +1,8 @@
+requirements-management
+requirements-traceability
+systems-analysis
+work-breakdown-structure
+quality-assurance
+test-planning
+scope-management
+technical-documentation

@@ -1,19 +1,25 @@
-# Canine Wellness Collective platform
+# Canine Wellness Collective
 
-**Category:** Built — local development milestone
+**Unified project repository** | v11.1 local development release | Production launch not verified
 
-## Accomplishment
+This repository consolidates the five professional portfolio wins for Canine Wellness Collective: platform engineering, project governance, requirements and quality, performance baseline, and business architecture.
 
-Reported local platform uses Python, SQLite, HTML, CSS and JavaScript, with education, wellness assessments, customer accounts, product management and administration.
+## Evidence index
 
-## Skills
+- [Canine Wellness Collective platform](evidence/platform-development/README.md)
+- [Integrated project governance](evidence/project-governance/README.md)
+- [Requirements engineering and quality planning](evidence/requirements-quality/README.md)
+- [Integrated project performance baseline](evidence/performance-baseline/README.md)
+- [Digital business architecture](evidence/business-architecture/README.md)
 
-python, sqlite, html, css, javascript, full-stack-development, software-architecture, e-commerce
+## Source and execution
 
-## Evidence and limitations
+The original v11.1 application archive was recovered and smoke-tested in an isolated local environment. See [test evidence](evidence/platform-development/smoke-test.md). The full release is supplied separately in an upload-ready ZIP; the application is runnable from this repository only once the original source files have been uploaded. Once uploaded, use Python 3.10+ and run `python server.py`; open http://127.0.0.1:8000/ . Configure real credentials outside Git.
 
-Project discussions, December 2, 2026. No original code or running application was inspected for this evidence pack.
+## Verification and safety
 
-Local development only; production launch not verified.
+Project planning counts and document completion are reported, not independently reconciled. Never commit customer data, live databases, uploaded media, credentials, or private financial records. The original server logs its administrator password at startup; fix that before production. A local smoke test is not a security audit or production acceptance test.
 
-See [evidence register](EVIDENCE.md) for provenance and the remaining verification steps. This case study is a retrospective summary, not an original business or technical record.
+## Consolidation
+
+The four legacy repositories' original README files and source commit identifiers are preserved in [the consolidation register](docs/consolidation/README.md). Retirement means archiving, not deletion.
